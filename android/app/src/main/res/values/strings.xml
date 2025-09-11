@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">proiect_practica</string>
+
+    <!-- Facebook config -->
+    <string name="facebook_app_id">3299111600238850</string>
+    <string name="facebook_client_token">10064508971556d0046c7d0430126c5e</string>
+    <string name="fb_login_protocol_scheme">fb3299111600238850</string>
+</resources>
